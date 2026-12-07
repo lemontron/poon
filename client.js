@@ -73,6 +73,7 @@ export { PushNotificationsBanner } from './client/PushNotificationsBanner.js';
 export { isMobile, isPwa, isStandalone } from './client/pwa-util.js';
 export { RadioButton } from './client/RadioButton.js';
 export { ReadMore } from './client/ReadMore.js';
+export { RelativeDate } from './client/RelativeDate.js';
 export { Reveal, setRevealOrigin } from './client/Reveal.js';
 export { Ribbon } from './client/Ribbon.js';
 export { ScreenHeader } from './client/ScreenHeader.js';

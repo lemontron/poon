@@ -272,6 +272,11 @@ button.touchable {display:flex;}
 .btn.borderless {border:none; background:none; color:var(--color);}
 .btn.solid {background:var(--color); color:var(--bg-primary);}
 .btn.loading, .btn.disabled {opacity:.3; pointer-events:none;}
+.btn.pulse {animation:buttonPulse 1.6s ease-out infinite;}
+@keyframes buttonPulse {
+    0% {box-shadow:0 0 0 0 color-mix(in srgb, var(--color) 70%, transparent);}
+    100% {box-shadow:0 0 0 12px transparent;}
+}
 .btn.square {width:var(--input-height); padding:0; flex:0 0 var(--input-height);}
 .btn.round {height:26px; width:26px; border-radius:50%; padding:0;}
 .btn.round .material-symbols {font-size:20px;}

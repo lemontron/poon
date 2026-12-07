@@ -20,6 +20,7 @@ import { ActivityIndicator } from './ActivityIndicator';
  * @property {boolean} [download]
  * @property {string} [iconImageUrl]
  * @property {boolean} [loading]
+ * @property {boolean} [pulse]
  * @property {boolean} [submit]
  * @property {boolean} [fullWidth]
  * @property {boolean} [active]
@@ -43,6 +44,7 @@ export const Button = ({
 	download,
 	iconImageUrl,
 	loading,
+	pulse,
 	submit,
 	fullWidth,
 	replaceState,
@@ -78,7 +80,7 @@ export const Button = ({
 			styles={styles}
 			disabled={disabled || loading}
 			type={submit ? 'submit' : 'button'}
-			className={c('btn', active ? 'solid' : 'outline', className, disabled && 'disabled', loading && 'loading', borderless && 'borderless', presentation && `btn-${presentation}`, fullWidth && 'full-width', color && `btn-${color}`, muted && 'muted', square && 'square', round && 'round', destructive && 'destructive')}
+			className={c('btn', active ? 'solid' : 'outline', className, disabled && 'disabled', loading && 'loading', pulse && !disabled && !loading && 'pulse', borderless && 'borderless', presentation && `btn-${presentation}`, fullWidth && 'full-width', color && `btn-${color}`, muted && 'muted', square && 'square', round && 'round', destructive && 'destructive')}
 			onClick={e => {
 				if (longPress.current.handled) {
 					e.preventDefault();

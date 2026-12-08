@@ -20,7 +20,7 @@ export const SidebarLayout = ({
 }) => {
 	const mobile = useMobile();
 
-	const renderPlacholder = () => {
+	const renderPlaceholder = () => {
 		if (loading) return <Loading/>;
 		return <Placeholder title={placeholder || 'No Content'}/>;
 	};
@@ -43,7 +43,7 @@ export const SidebarLayout = ({
 					<ScrollView frame safePadding>
 						<VStack spacing>
 							{SidebarComponent && renderSidebar()}
-							{MainComponent || renderPlacholder()}
+							{MainComponent || renderPlaceholder()}
 						</VStack>
 					</ScrollView>
 				</FabLayout>
@@ -69,7 +69,7 @@ export const SidebarLayout = ({
 					<FabLayout FabComponent={FabComponent}>
 						{MainComponent ? (
 							<ScrollView frame children={MainComponent}/>
-						) : renderPlacholder()}
+						) : renderPlaceholder()}
 					</FabLayout>
 					{BottomComponent}
 				</VStack>
